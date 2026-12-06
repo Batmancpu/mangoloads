@@ -4,7 +4,7 @@
   const status=document.getElementById("releaseStatus");
   const empty=document.getElementById("noDownloads");
   const search=document.getElementById("downloadSearch");
-  const cacheKey="mangoloads.release-catalogue.v6";
+  const cacheKey="mangoloads.release-catalogue.v7";
   const cacheAge=20*60*1000;
   let applications=[];
   let activeFilter="all";
@@ -37,7 +37,7 @@
         : "";
       const fallback='<span class="fallback-icon" '+(app.iconUrl?'hidden':'')+'>'+esc(app.icon||app.initial||"m.")+'</span>';
       const download=available
-        ? '<a class="button primary" href="'+esc(build.assetUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="Download the latest '+esc(app.title)+' APK">↓ Download APK</a>'
+        ? '<a class="button primary" href="'+esc(build.assetUrl)+'" target="_blank" rel="noopener noreferrer" aria-label="Download the latest '+esc(app.title)+' APK">Download APK</a>'
         : '<a class="button" href="'+detailUrl(app)+'">View availability ↗</a>';
       const statusLabel=available?(preview?"Preview / test build":"Release build"):"No APK published";
       const size=bytes(build.assetBytes);

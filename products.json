@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-06T12:12:00Z",
+  "generatedAt": "2026-12-06T18:04:03Z",
   "apps": [
     {
       "id": "brrrnews",
@@ -91,7 +91,7 @@
       "upstream": "https://github.com/AshwinSoni-01/FrostKeys",
       "releaseNote": "Original-signed GitHub release",
       "heroArt": "keyboard",
-      "heroImage": "../../assets/visuals/brrboard-identity.webp",
+      "heroImage": "../../assets/showcase/board.webp",
       "features": [
         {
           "eyebrow": "MATERIALS AND FEEL",
@@ -138,7 +138,7 @@
           "image": ""
         }
       ],
-      "caveat": "This is a MangoLoads continuation of FrostKeys / HeliBoard, not an official upstream release. Android keyboards can process sensitive text: review the privacy policy and verify the signing identity. The current package com.mangoloads.board cannot update the older com.orion.frostkeys.brrrboard package in place. Product artwork is not a current keyboard screenshot; device acceptance is ongoing.",
+      "caveat": "New installs need separate setup for the offline voice model. See the project README for the signed bootstrap and upgrade guidance. Verify device-specific behavior before relying on a feature.",
       "screenshot": "",
       "tags": [
         "Android",
@@ -148,7 +148,8 @@
         "English and Hinglish",
         "Offline voice option",
         "Upstream fork"
-      ]
+      ],
+      "heroCaption": "Cropped from the project’s public device capture"
     },
     {
       "id": "expboard",
@@ -291,7 +292,7 @@
       "upstream": "https://github.com/MetrolistGroup/Metrolist",
       "releaseNote": "Personal pre-release build",
       "heroArt": "music",
-      "heroImage": "https://raw.githubusercontent.com/Batmancpu/Metrolist/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_2.png",
+      "heroImage": "",
       "features": [
         {
           "eyebrow": "01 / THE LIBRARY",
@@ -302,7 +303,7 @@
             "Personal visual customisation",
             "Upstream project attribution"
           ],
-          "image": "https://raw.githubusercontent.com/Batmancpu/Metrolist/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_1.png"
+          "image": ""
         },
         {
           "eyebrow": "02 / THE EXPERIENCE",
@@ -313,11 +314,11 @@
             "ColorOS-oriented build",
             "Release history kept on GitHub"
           ],
-          "image": "https://raw.githubusercontent.com/Batmancpu/Metrolist/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_3.png"
+          "image": ""
         }
       ],
       "caveat": "This is a personal fork, not an official MetrolistGroup build. The upstream README reports maintenance mode and notes regional availability restrictions for YouTube Music. Use only where the service is available and in accordance with its terms.",
-      "screenshot": "https://raw.githubusercontent.com/Batmancpu/Metrolist/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_4.png",
+      "screenshot": "",
       "tags": [
         "Android",
         "Music",
@@ -436,7 +437,7 @@
       "description": "This repository is a release-only archive; its README states that it does not contain application source code. No APK asset is currently attached to a GitHub Release in this repository.",
       "type": "community",
       "category": "community",
-      "status": "No APK attached",
+      "status": "Source and release archive",
       "accent": "blue",
       "icon": "af",
       "iconUrl": "",
@@ -477,6 +478,143 @@
         "Release archive",
         "Upstream project"
       ]
+    },
+    {
+      "id": "brrplayer",
+      "title": "brrPlayer",
+      "kicker": "VIDEO · ANDROID",
+      "subtitle": "A shelf for your own films.",
+      "intro": "A shelf for your own films.",
+      "description": "A local Android video library with cover-led browsing and a dedicated playback interface.",
+      "type": "original",
+      "category": "original",
+      "status": "Public Android releases",
+      "accent": "blue",
+      "icon": "bp",
+      "iconUrl": "assets/showcase/player-catalogue.webp",
+      "repo": "https://github.com/Batmancpu/Player",
+      "upstream": "",
+      "heroImage": "../../assets/showcase/player-catalogue.webp",
+      "heroCaption": "Android 15 emulator capture with synthetic media",
+      "heroArt": "archive",
+      "features": [
+        {
+          "title": "Start with your collection.",
+          "body": "Browse a local catalogue built around cover art, then jump into playback.",
+          "points": [
+            "Local library",
+            "Cover-led browse"
+          ],
+          "image": "../../assets/showcase/player-catalogue.webp"
+        },
+        {
+          "title": "An experiment in depth.",
+          "body": "Glass Lab explores how the player’s surfaces, overlays and controls can move together.",
+          "points": [
+            "Glass Lab preview"
+          ],
+          "image": "../../assets/showcase/player-glass.webp"
+        }
+      ],
+      "tags": [
+        "Android",
+        "Video",
+        "Local library",
+        "Glass Lab"
+      ],
+      "caveat": "Glass Lab is an experiment; these emulator captures use synthetic content and do not represent every device."
+    },
+    {
+      "id": "friday",
+      "title": "Friday",
+      "kicker": "OFFLINE ASSISTANT · ANDROID",
+      "subtitle": "Say it. Leave it on your phone.",
+      "intro": "Say it. Leave it on your phone.",
+      "description": "An offline Android assistant for supported phone actions, with a “Hey Friday” wake phrase and on-device speech recognition.",
+      "type": "original",
+      "category": "original",
+      "status": "Public Android releases",
+      "accent": "violet",
+      "icon": "fr",
+      "iconUrl": "assets/showcase/friday.webp",
+      "repo": "https://github.com/Batmancpu/Assistant",
+      "upstream": "",
+      "heroImage": "../../assets/showcase/friday.webp",
+      "heroCaption": "Official Friday identity artwork, not a screenshot",
+      "heroArt": "mark",
+      "features": [
+        {
+          "title": "Everyday actions.",
+          "body": "Use supported voice commands for tasks like setting a timer or opening an app.",
+          "points": [
+            "Timers",
+            "App actions"
+          ],
+          "image": ""
+        },
+        {
+          "title": "Models stay on the device.",
+          "body": "The project provides a full offline installer and smaller updates for devices with models already installed.",
+          "points": [
+            "On-device recognition",
+            "Separate update path"
+          ],
+          "image": ""
+        }
+      ],
+      "tags": [
+        "Android",
+        "Offline voice",
+        "Timers",
+        "On-device models"
+      ],
+      "caveat": "Install the model-inclusive build first if the speech packs are missing. Check the project README for the current setup path and device limitations."
+    },
+    {
+      "id": "brrwatch",
+      "title": "brrWatch",
+      "kicker": "WATCH COMPANION · ANDROID",
+      "subtitle": "A calmer home for your watch.",
+      "intro": "A calmer home for your watch.",
+      "description": "An Android companion for the T700 Pro Max project. Connect over Bluetooth and explore carefully guarded watch controls and queries.",
+      "type": "original",
+      "category": "original",
+      "status": "Public Android releases",
+      "accent": "mint",
+      "icon": "bw",
+      "iconUrl": "assets/showcase/watch.webp",
+      "repo": "https://github.com/Batmancpu/brrWatch",
+      "upstream": "",
+      "heroImage": "../../assets/showcase/watch.webp",
+      "heroCaption": "Official brrWatch identity artwork, not a screenshot",
+      "heroArt": "mark",
+      "features": [
+        {
+          "title": "Start with a connection.",
+          "body": "Reconnect to a supported watch and use time sync without changing the watch firmware.",
+          "points": [
+            "Bluetooth companion",
+            "Time sync"
+          ],
+          "image": ""
+        },
+        {
+          "title": "A preview before a change.",
+          "body": "Use a watch-shaped preview to compose wallpaper crops. Transfer support depends on the device and build.",
+          "points": [
+            "Wallpaper crop preview",
+            "Guarded device actions"
+          ],
+          "image": ""
+        }
+      ],
+      "tags": [
+        "Android",
+        "Bluetooth",
+        "T700 Pro Max",
+        "Wallpaper preview"
+      ],
+      "caveat": "The watch model and firmware affect available features. A published build does not establish that every operation works on every watch."
     }
   ]
 }

@@ -1,5 +1,14 @@
 # MangoLoads website — maintenance context
 
+## 2026-12-06: image-first product showcase
+
+- Existing GitHub Pages root and product/legacy routes preserved. The homepage leads with short visual chapters and an application directory, with no need to animate content for it to appear. Product and download pages use the common visual treatment.
+- Newly catalogued: brrPlayer, Friday and brrWatch. Retained the existing public projects and experiments. The empty downloader repository is not represented as a shipped app; this is a curated product site, not a mirror of every repository.
+- Public release snapshots: brrBoard v1.0.468, brrPlayer v0.1.409, brrMusic v16.1.0.5, Friday v0.0.38, brrWatch v0.4.8 and CurrentLens android-23. Live lookups and verified fallbacks remain; Friday fresh installs and brrBoard offline voice require their documented provisioning paths.
+- Image sources: [brrBoard approved device composition](https://github.com/Batmancpu/brrrBoard/blob/v1.0.468/art/brand/mangoloads/privacy-cover.webp); [brrPlayer emulator catalogue and Glass Lab provenance](https://github.com/Batmancpu/Player/commit/aace44a0e863b8ac10c775f336c81e633087b597); [Friday identity art](https://github.com/Batmancpu/Assistant/blob/v0.0.38/branding/friday/friday_readme.png); [brrWatch identity art](https://github.com/Batmancpu/brrWatch/blob/v0.4.8/docs/brand/icon-color.webp). No personal-device logs, private backup assets, or borrowed upstream screens used as proof of current app UI.
+- Motion references: [Claude Code-built 6G Studio case study](https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/), [Au-rel studio portfolio](https://tympanus.net/codrops/2026/11/09/au-rel-io/), [Apple iPhone Air product story](https://www.apple.com/iphone-air/), and [Chrome scrollytelling guidance](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scrollytelling). No third-party site artwork or code imported.
+
+
 ## 2026-11-20: project refresh and premium redesign
 
 **Owner request:** Update the existing website with the newest state of the owner's GitHub projects, redesign it with refined, premium Apple-like *visual craft*, create original supporting imagery/icons, and deploy the improvements to the existing GitHub Pages repository.

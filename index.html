@@ -3,155 +3,112 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="MangoLoads — apps, experiments and small tools by Batmancpu. Ideas, direction and testing by one person; much of the code built with AI.">
+  <meta name="theme-color" content="#080e20">
+  <meta name="description" content="MangoLoads is an independent Android studio. Explore brrBoard, brrPlayer, brrWatch, Friday, brrMusic and more.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="MangoLoads — Ideas, made useful">
-  <meta property="og:description" content="Thoughtfully made Android apps. Meet brrBoard, brrMusic, brrrNews and the rest of the collection.">
+  <meta property="og:title" content="MangoLoads — Good things in motion">
+  <meta property="og:description" content="An indie Android studio. Apps and experiments, made with care.">
   <meta property="og:image" content="https://batmancpu.github.io/mangoloads/assets/visuals/brrboard-identity.webp">
-  <title>MangoLoads — Thoughtful software, beautifully made</title>
+  <title>MangoLoads — Good things in motion</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="apple.css"><link rel="stylesheet" href="premium.css">
+  <link rel="stylesheet" href="studio.css">
 </head>
-<body class="home-page">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="MangoLoads home">
-      <span class="brand-symbol" aria-hidden="true">
-        <svg viewBox="0 0 40 40" fill="none"><path d="M21.1 5.3c-2.7 3.2-3.4 5.7-3.1 8.1 2.8-1.7 5.2-4.7 5.8-8.9 3.8 1.7 7.2 5.1 8.7 9.7 3.4 10.1-2.5 20.4-11.8 21.4C11.2 36.7 4.5 29.8 5.7 20.8 6.9 12.4 13.4 7.6 21.1 5.3Z" fill="#DFA44F"/><path d="M18.2 9.8c1.9-4.4 5.2-6.6 9-7.3-1.1 4.8-4.3 7.7-9 7.3Z" fill="#66816B"/><path d="M11.1 24.3c1.6 5.1 5.5 7.8 10.5 7.3" stroke="#FFF5DF" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round"/></svg>
-      </span>
-      <span class="brand-name">mangoloads</span>
-    </a>
-    <nav class="primary-nav" aria-label="Main navigation">
-      <a href="#featured">Featured</a>
-      <a href="#collection">Our apps</a>
-      <a href="#about">About</a>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">◐</button>
-      <a class="header-link dark" href="downloads.html">Downloads</a>
-    </div>
+<body class="studio">
+  <a class="studio-skip" href="#main">Skip to content</a>
+  <header class="studio-head">
+    <a class="studio-brand" href="./" aria-label="MangoLoads home"><img src="favicon.svg" width="30" height="30" alt=""><span>MangoLoads</span></a>
+    <nav aria-label="Main navigation"><a href="#featured">Featured</a><a href="#collection">Apps</a><a href="#about">About</a></nav>
+    <div class="studio-head-actions"><button class="studio-appearance" type="button" hidden aria-label="Switch to dark appearance" aria-pressed="false">◐</button><a class="studio-download" href="downloads.html">Downloads</a></div>
+    <span class="studio-progress" aria-hidden="true"></span>
   </header>
-
   <main id="main">
-    <section class="container hero premiere-hero" id="top">
-      <div class="hero-copy fade-up">
-        <div class="eyebrow"><span class="eyebrow-spark" aria-hidden="true"></span> THE MANGOLOADS STUDIO</div>
-        <h1>Made to feel<br><span class="soft">a little more.</span></h1>
-        <p>Small ideas, thoughtfully built into software you want to use. From a beautiful everyday keyboard to a more personal way to listen.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="apps/brrrboard/">Meet brrBoard</a>
-          <a class="button" href="#collection">Explore the collection</a>
-        </div>
-        <div class="hero-foot"><span>Made for Android</span><i></i><span>Designed with care</span><i></i><span>Always evolving</span></div>
+    <section class="studio-hero" id="top" aria-labelledby="hero-title">
+      <div class="studio-hero-copy">
+        <p class="studio-label"><i></i> Independent Android studio</p>
+        <h1 id="hero-title">Good things<br><em>in motion.</em></h1>
+        <p class="studio-deck">Apps and experiments, made with care.</p>
+        <a class="studio-pill light" href="#collection">Explore the apps</a>
       </div>
-
-      <div class="hero-art fade-up" aria-label="Official brrBoard brand artwork">
-        <div class="hero-product-plinth">
-          <div class="hero-product-halo"></div>
-          <img class="hero-board-mark" src="assets/visuals/brrboard-brand.webp" width="700" height="700" alt="Official brrBoard blue keyboard with a mango-shaped glass badge" fetchpriority="high">
-          <div class="hero-product-label"><span>Introducing</span><strong>brrBoard</strong><small>Your keyboard, thoughtfully made.</small></div>
+      <div class="studio-keyline" aria-hidden="true"><span></span><span></span><span></span></div>
+      <figure class="studio-hero-capture">
+        <img src="assets/showcase/board.webp" width="702" height="558" fetchpriority="high" alt="Dark brrBoard keyboard with translucent keys">
+        <figcaption>brrBoard <span>App UI crop</span></figcaption>
+      </figure>
+      <p class="studio-hero-note">Made for Android <span>Designed by MangoLoads</span></p>
+    </section>
+    <section class="studio-feature studio-board" id="featured" aria-labelledby="board-title">
+      <div class="studio-feature-copy">
+        <p class="studio-label"><i></i> Keyboard · brrBoard</p>
+        <h2 id="board-title">Your words.<br><em>Your space.</em></h2>
+        <p>Swipe, speak and paste with a local-first keyboard built around what you do every day.</p>
+        <div class="studio-actions">
+          <a class="studio-pill dark" href="apps/brrrboard/">Explore brrBoard</a>
+          <a class="studio-text" data-brrboard-download href="https://github.com/Batmancpu/brrrBoard/releases/download/v1.0.468/brrBoard.apk">Android APK <small id="heroLatestVersion">v1.0.468</small></a>
         </div>
-        <div class="hero-product-chip"><span class="hero-product-chip-dot"></span><span>Latest Android build<br><b id="heroLatestVersion">v1.0.186</b></span></div>
+      </div>
+      <figure class="studio-board-art studio-drift">
+        <img src="assets/visuals/brrboard-brand.webp" loading="lazy" alt="Official brrBoard keyboard and glass mango brand artwork">
+        <figcaption>Original brrBoard artwork</figcaption>
+      </figure>
+    </section>
+    <section class="studio-feature studio-player" aria-labelledby="player-title">
+      <div class="studio-feature-copy">
+        <p class="studio-label"><i></i> Video · brrPlayer</p>
+        <h2 id="player-title">The lights<br><em>go down.</em></h2>
+        <p>Your local video library, in a player that puts the picture first.</p>
+        <a class="studio-pill light" href="apps/brrplayer/">Explore brrPlayer</a>
+      </div>
+      <figure class="studio-player-art">
+        <img class="studio-player-screen studio-player-front" src="assets/showcase/player-catalogue.webp" width="320" height="590" loading="lazy" alt="brrPlayer catalog with sample movie titles">
+        <img class="studio-player-screen studio-player-back" src="assets/showcase/player-glass.webp" width="320" height="590" loading="lazy" alt="brrPlayer experimental Glass Lab screen">
+        <figcaption>Android emulator captures · sample library and experimental UI</figcaption>
+      </figure>
+    </section>
+    <section class="studio-collection" id="collection" aria-labelledby="collection-title">
+      <header class="studio-section-intro">
+        <p class="studio-label"><i></i> The collection</p>
+        <h2 id="collection-title">Find your thing.</h2>
+        <a class="studio-text" href="downloads.html">See available downloads</a>
+      </header>
+      <div class="studio-grid">
+        <a class="studio-card studio-card-watch" href="apps/brrwatch/">
+          <span class="studio-card-media studio-drift"><img src="assets/showcase/watch.webp" width="512" height="512" loading="lazy" alt=""></span>
+          <span class="studio-card-caption"><span><strong>brrWatch</strong><small>Android watch companion</small></span><span class="studio-card-cta">Explore</span></span>
+        </a>
+        <a class="studio-card studio-card-friday" href="apps/friday/">
+          <span class="studio-card-media studio-drift"><img src="assets/showcase/friday.webp" width="384" height="384" loading="lazy" alt=""></span>
+          <span class="studio-card-caption"><span><strong>Friday</strong><small>Offline voice assistant</small></span><span class="studio-card-cta">Explore</span></span>
+        </a>
+        <a class="studio-card studio-card-music" href="apps/brrmusic/">
+          <span class="studio-card-media studio-drift"><img src="assets/showcase/music.svg" loading="lazy" alt=""></span>
+          <span class="studio-card-caption"><span><strong>brrMusic</strong><small>Music player · community fork</small></span><span class="studio-card-cta">Explore</span></span>
+        </a>
+        <a class="studio-card studio-card-news" href="apps/brrrnews/">
+          <span class="studio-card-media studio-drift"><img src="assets/showcase/news.svg" loading="lazy" alt=""></span>
+          <span class="studio-card-caption"><span><strong>brrrNews</strong><small>Current affairs · CurrentLens</small></span><span class="studio-card-cta">Explore</span></span>
+        </a>
+      </div>
+      <div class="studio-lab" aria-labelledby="lab-title">
+        <header><p class="studio-label"><i></i> Early builds &amp; forks</p><h3 id="lab-title">From the lab.</h3></header>
+        <ul>
+          <li><a href="apps/brrspeak/"><strong>brrSpeak</strong><span>Speech experiment</span></a></li>
+          <li><a href="apps/expboard/"><strong>expBoard</strong><span>Keyboard prototype</span></a></li>
+          <li><a href="apps/liquidlab/"><strong>Liquid Lab</strong><span>Optics experiment</span></a></li>
+          <li><a href="apps/metrolist/"><strong>Metrolist Fluid</strong><span>Community fork</span></a></li>
+          <li><a href="apps/afusekt/"><strong>AfuseKt</strong><span>Release archive</span></a></li>
+          <li><a href="https://github.com/Batmancpu?tab=repositories"><strong>More on GitHub</strong><span>Public source projects</span></a></li>
+        </ul>
       </div>
     </section>
-
-    <div class="container home-index" aria-label="Collection categories">
-      <span>Thoughtful keyboards</span><i></i>
-      <span>Better listening</span><i></i>
-      <span>Reading with context</span><i></i>
-      <span>Beautiful experiments</span>
-    </div>
-
-    <section class="container board-spotlight" id="featured" aria-labelledby="spotlightTitle">
-      <div class="spotlight-heading fade-up">
-        <div class="spotlight-copy"><div class="kicker">The featured experience · brrBoard</div><h2 id="spotlightTitle">A keyboard that<br><em>feels like yours.</em></h2><p>A fast, local-first Android keyboard. Frosted surfaces, practical everyday tools and an identity crafted down to the smallest detail.</p><div class="spotlight-actions"><a class="button primary" href="apps/brrrboard/">Explore brrBoard</a><a class="text-link" data-brrboard-download href="https://github.com/Batmancpu/brrrBoard/releases/download/v1.0.186/brrBoard.apk">Get the Android APK</a></div></div>
-        <div class="spotlight-brand-frame"><img src="assets/visuals/brrboard-identity.webp" width="1440" height="520" alt="Official brrBoard MangoLoads identity artwork" loading="lazy"><span>Official product identity · not a UI screenshot</span></div>
-      </div>
-      <div class="spotlight-feature-grid fade-up">
-        <article><span class="spotlight-icon" aria-hidden="true">✧</span><h3>Beautifully frosted.</h3><p>Layered surfaces and carefully considered controls, designed for daily use.</p></article>
-        <article><span class="spotlight-icon" aria-hidden="true">⌘</span><h3>Typing stays local.</h3><p>English and Hinglish vocabulary, suggestions and personal learning on your device.</p></article>
-        <article><span class="spotlight-icon" aria-hidden="true">◈</span><h3>Your words are yours.</h3><p>No internet permission in the keyboard. Voice and imported swipe tools have explicit setup requirements.</p></article>
-      </div>
-    </section>
-
-    <section class="container collection" id="collection">
-      <div class="section-heading fade-up">
-        <div><div class="kicker">Take a closer look</div><h2>A few things<br>I've been making.</h2></div>
-        <p>Swipe through the collection. Each project has its own page, with the details, features, screenshots and latest available build.</p>
-      </div>
-
-      <div class="carousel-shell fade-up">
-        <div class="carousel-controls">
-          <div class="carousel-progress"><strong id="slideCurrent">01</strong><span>—</span><span id="slideTotal">08</span><span>PROJECTS</span></div>
-          <div>
-            <button class="carousel-arrow" type="button" id="slidePrev" aria-label="Previous project">←</button>
-            <button class="carousel-arrow" type="button" id="slideNext" aria-label="Next project">→</button>
-          </div>
-        </div>
-
-        <div class="carousel-track" id="projectCarousel" tabindex="0" aria-label="Swipe through all eight applications">
-          <a class="product-slide slide-news" href="apps/brrrnews/" data-slide>
-            <div class="slide-copy"><span class="slide-index">01 / 08</span><span class="slide-category">News · Android</span><h3>brrrNews</h3><p class="slide-tagline">Read beyond<br>the headline.</p><p class="slide-description">Current affairs with context, subject-aware discovery and tools to help the important details stay with you.</p><span class="slide-link">Explore brrrNews <span>↗</span></span></div>
-            <div class="slide-art"><div class="slide-image-frame"><div class="art-fallback"><div class="art-library"><b>THE DAILY BRIEF</b><span></span><span></span><span></span><span></span></div></div></div></div>
-          </a>
-
-          <a class="product-slide slide-board" href="apps/brrrboard/" data-slide>
-            <div class="slide-copy"><span class="slide-index">02 / 08</span><span class="slide-category">Keyboard · Android</span><h3>brrBoard</h3><p class="slide-tagline">Your keyboard.<br>Thoughtfully made.</p><p class="slide-description">A local-first frosted keyboard with offline typing, Emoji and Clipboard tools, and the MangoLoads identity.</p><span class="slide-link">Explore brrBoard</span></div>
-            <div class="slide-art"><div class="slide-image-frame board-slide-frame"><img src="assets/visuals/brrboard-brand.webp" alt="Official brrBoard keyboard-and-mango identity artwork" loading="lazy"></div></div>
-          </a>
-
-          <a class="product-slide slide-exp" href="apps/expboard/" data-slide>
-            <div class="slide-copy"><span class="slide-index">03 / 08</span><span class="slide-category">Keyboard · Prototype</span><h3>expBoard</h3><p class="slide-tagline">Typing that<br>stays out of the way.</p><p class="slide-description">Fast English and Hinglish typing, personal vocabulary and deterministic suggestions in a lightweight prototype.</p><span class="slide-link">Explore expBoard <span>↗</span></span></div>
-            <div class="slide-art"><div class="slide-image-frame"><div class="art-fallback"><div class="art-keyboard"><div class="art-keyboard-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-keyboard-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-keyboard-row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div>
-          </a>
-
-          <a class="product-slide slide-liquid" href="apps/liquidlab/" data-slide>
-            <div class="slide-copy"><span class="slide-index">04 / 08</span><span class="slide-category">Visual experiment · Web</span><h3>Liquid Lab</h3><p class="slide-tagline">Glass, light<br>and a little physics.</p><p class="slide-description">An interactive optical test bench exploring refraction, light response and the details behind Liquid Glass.</p><span class="slide-link">Explore Liquid Lab <span>↗</span></span></div>
-            <div class="slide-art"><div class="slide-image-frame"><div class="art-fallback"><div class="art-lens"></div></div></div></div>
-          </a>
-
-          <a class="product-slide slide-metro" href="apps/metrolist/" data-slide>
-            <div class="slide-copy"><span class="slide-index">05 / 08</span><span class="slide-category">Music · Android</span><h3>Metrolist Fluid</h3><p class="slide-tagline">A familiar library,<br>reworked.</p><p class="slide-description">A personal Metrolist build with a fluid visual treatment and ColorOS-oriented changes.</p><span class="slide-link">Explore Metrolist <span>↗</span></span></div>
-            <div class="slide-art"><div class="slide-image-frame"><img src="https://raw.githubusercontent.com/Batmancpu/Metrolist/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_2.png" alt="Metrolist music player interface" loading="lazy"></div></div>
-          </a>
-
-          <a class="product-slide slide-bit" href="apps/brrmusic/" data-slide>
-            <div class="slide-copy"><span class="slide-index">06 / 08</span><span class="slide-category">Music · Android</span><h3>brrMusic</h3><p class="slide-tagline">More room<br>to breathe.</p><p class="slide-description">A personal music fork with adaptive stereo processing and a refined, fluid ColorOS-oriented experience.</p><span class="slide-link">Explore brrMusic</span></div>
-            <div class="slide-art"><div class="slide-image-frame cover music-slide-frame"><img src="https://raw.githubusercontent.com/Batmancpu/brrMusic/main/.github/assets/brrmusic-banner.svg" alt="Official brrMusic product banner" loading="lazy"></div></div>
-          </a>
-
-          <a class="product-slide slide-dictate" href="apps/brrspeak/" data-slide>
-            <div class="slide-copy"><span class="slide-index">07 / 08</span><span class="slide-category">Experimental companion · Android</span><h3>brrSpeak</h3><p class="slide-tagline">A voice experiment.<br>Built to learn.</p><p class="slide-description">An independent Dictate fork exploring record-first transcription handoff with brrBoard. Device acceptance remains in progress.</p><span class="slide-link">Explore brrSpeak</span></div>
-            <div class="slide-art"><div class="slide-image-frame speak-slide-frame"><div class="speak-visual" aria-hidden="true"><span class="speak-orb">●</span><span class="speak-wave">▂▄▇▃▆▄▂</span><strong>brrSpeak</strong></div></div></div>
-          </a>
-
-          <a class="product-slide slide-afuse" href="apps/afusekt/" data-slide>
-            <div class="slide-copy"><span class="slide-index">08 / 08</span><span class="slide-category">Media · Android</span><h3>AfuseKt</h3><p class="slide-tagline">A release shelf<br>for a media player.</p><p class="slide-description">A third-party release archive. The app's source is maintained elsewhere, and no APK is currently attached here.</p><span class="slide-link">Explore AfuseKt <span>↗</span></span></div>
-            <div class="slide-art"><div class="slide-image-frame"><div class="art-fallback"><div class="art-library"><b>YOUR LIBRARY</b><span></span><span></span><span></span><span></span></div></div></div></div>
-          </a>
-        </div>
-        <div class="carousel-foot"><div class="carousel-dots" id="carouselDots" aria-label="Choose a project"></div><span>Swipe to explore</span><a href="downloads.html">All applications <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="container home-end fade-up" id="about">
-      <div>
-        <div class="kicker">Behind the ideas</div>
-        <h2>One person.<br>Many good ideas.<br>Always in progress.</h2>
-        <p>MangoLoads is a growing collection of apps and experiments. I bring the ideas, product decisions and testing; AI helps me turn much of the code into working software. It's personal, iterative and always open to improvement.</p>
-        <a class="button" href="downloads.html">Find something to try <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="home-end-meta"><strong>Nothing here needs to be bigger than it is.</strong><span>Just useful things, made with care, improved over time and shared when they're ready.</span></div>
+    <section class="studio-about" id="about" aria-labelledby="about-title">
+      <p class="studio-label"><i></i> About MangoLoads</p>
+      <h2 id="about-title">Small studio.<br><em>Thoughtful software.</em></h2>
+      <p>Independent projects and open-source experiments, directed and tested by a person, built with help from AI.</p>
+      <a class="studio-pill light" href="https://github.com/Batmancpu">Visit the GitHub profile</a>
     </section>
   </main>
-
-  <footer class="container site-footer">
-    <span>© <span data-year></span> MangoLoads</span>
-    <div class="footer-links"><a href="#top">Back to top ↑</a><a href="downloads.html">Downloads</a><a href="https://github.com/Batmancpu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-  </footer>
-  <script src="site.js" defer></script><script src="premium.js" defer></script>
+  <footer class="studio-foot"><a class="studio-brand" href="#top"><img src="favicon.svg" width="23" height="23" alt=""><span>MangoLoads</span></a><span>© <span data-studio-year>2026</span> MangoLoads</span><a href="downloads.html">Downloads</a></footer>
+  <script src="premium.js" defer></script>
+  <script src="studio.js" defer></script>
 </body>
 </html>
