@@ -37,8 +37,7 @@
  }
 
  function heroVisual(app){
-  if(app.id==="brrrboard")return '<figure class="bb-stage studio-board-stage"><img src="../../assets/showcase/board.webp" alt="Dark brrBoard keyboard with its suggestion strip and blue action key"><figcaption class="bb-stage-caption">Cropped from the project’s public device capture</figcaption></figure>';
-  if(app.heroCaption&&app.heroImage)return '<figure class="studio-product-stage"><img src="'+esc(app.heroImage)+'" alt="'+esc(app.title+' · '+app.heroCaption)+'" loading="eager"><figcaption>'+esc(app.heroCaption)+'</figcaption></figure>';
+  if(app.id==="brrrboard")return '<div class="bb-stage"><img src="../../assets/visuals/brrboard-brand.webp" width="700" height="700" alt="Official brrBoard keyboard-and-mango MangoLoads logo"><span class="bb-stage-caption">Official identity artwork · not a keyboard screenshot</span></div>';
   const fallback='<div class="product-art '+esc(app.heroArt||"")+'"><div class="product-art-visual">'+art(app.heroArt,app.icon,0)+'</div><div class="product-art-label"><span>MANGOLOADS</span><span>'+esc(app.id.toUpperCase())+'</span></div></div>';
   if(!app.heroImage)return fallback;
   const wide=app.id==="bitchord"||app.id==="dictate"||/Banner\.png|banner_\d+/i.test(app.heroImage);
@@ -133,11 +132,8 @@
   document.getElementById("productDetails").innerHTML=
    '<div class="kicker">At a glance</div><h2>What it brings together.</h2><div class="feature-list">'+(app.tags||[]).map(tag=>'<span class="feature-pill">'+esc(tag)+'</span>').join("")+'</div>'+
    (app.caveat?'<div class="product-caveat">'+esc(app.caveat)+'</div>':"")+
-   (app.id==="brrrboard"?'<div class="bb-install-guide"><h3>Before you install</h3><div><p><b>New installation.</b> The regular update APK does not include the large offline voice model. Voice needs a separate, original-signed model-inclusive bootstrap release.</p><p><b>Updating an older app.</b> The current Android package is <code>com.mangoloads.board</code>. The former package cannot update in place; export and restore your settings first.</p><p><b>Swipe input.</b> English QWERTY swipe decoding is bundled. The optional Google-compatible decoder can still be imported separately.</p></div><a href="https://github.com/Batmancpu/brrrBoard/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read the full setup guide</a><a href="https://github.com/Batmancpu/brrrBoard/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer">Privacy details</a></div>':"");
+   (app.id==="brrrboard"?'<div class="bb-install-guide"><h3>Before you install</h3><div><p><b>New installation.</b> The regular update APK does not include the large offline voice model. Voice needs a separate, original-signed model-inclusive bootstrap release.</p><p><b>Updating an older app.</b> The current Android package is <code>com.mangoloads.board</code>. The former package cannot update in place; export and restore your settings first.</p><p><b>Swipe input.</b> Compatible offline gesture libraries are imported separately. The standard APK does not silently ship one.</p></div><a href="https://github.com/Batmancpu/brrrBoard/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read the full setup guide</a><a href="https://github.com/Batmancpu/brrrBoard/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer">Privacy details</a></div>':"");
   if(app.id==="brrrboard")renderBrrBoardHistory(build);
-  if(app.id==="friday"){
-   document.getElementById("productDetails").insertAdjacentHTML("beforeend",'<div class="bb-install-guide studio-install"><h3>First time installing?</h3><p>Use the model-inclusive installer linked in Friday’s README and finish offline provisioning before moving to the smaller update. If both models are already ready, update in place.</p><a href="https://github.com/Batmancpu/Assistant#install-once-update-normally">Read the current installation options</a></div>');
-  }
 
   const final=document.getElementById("productFinal");
   const copy=build.assetUrl?"The latest published APK is hosted on GitHub. Check the version and release notes before installing.":"There is no APK attached to the GitHub Releases list right now. The source repository remains available.";
